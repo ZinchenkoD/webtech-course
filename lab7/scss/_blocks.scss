@@ -130,6 +130,13 @@
   border: $border-width solid $color-snow;
   box-shadow: $shadow-hard;
   padding: $spacing-sm;
+  transition: transform 0.05s steps(1), border-color 0.05s steps(1);
+
+  &:hover {
+    transform: translate(-2px, -2px);
+    border-color: $color-gold;
+    box-shadow: ($shadow-offset + 2px) ($shadow-offset + 2px) 0px #050814;
+  }
 
   &__icon {
     display: inline-block;

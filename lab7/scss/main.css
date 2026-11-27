@@ -157,6 +157,12 @@
   border: 4px solid #f8f9fa;
   box-shadow: 6px 6px 0px #050814;
   padding: 16px;
+  transition: transform 0.05s steps(1), border-color 0.05s steps(1);
+}
+.wish-card:hover {
+  transform: translate(-2px, -2px);
+  border-color: #ffbe0b;
+  box-shadow: 8px 8px 0px #050814;
 }
 .wish-card__icon {
   display: inline-block;
