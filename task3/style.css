@@ -182,8 +182,8 @@ section{
 }
 
 .video-preview{
-    width: 450px;
-    height: 300px;
+    width: 350px;
+    height: 250px;
     border-radius: 30px;
     background-color: lightgray;
     margin-bottom: 10px;
@@ -192,7 +192,7 @@ section{
 .video-info{
     display: flex;
     gap: 20px;
-    max-width: 450px;;
+    max-width: 350px;;
 }
 
 .video-title{

@@ -1,0 +1,181 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.page {
+  min-height: 100vh;
+  background-color: #0b132b;
+  color: #f8f9fa;
+  font-family: "Press Start 2P", monospace;
+  font-size: 12px;
+  line-height: 1.8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  background-image: radial-gradient(#f8f9fa 2px, transparent 2px), radial-gradient(rgba(248, 249, 250, 0.5) 2px, transparent 2px);
+  background-size: 64px 64px;
+  background-position: 0 0, 32px 32px;
+  animation: snowfall 6s linear infinite;
+}
+.page__garland {
+  margin-bottom: 24px;
+}
+.page__postcard {
+  width: 100%;
+  max-width: 860px;
+}
+
+@keyframes snowfall {
+  from {
+    background-position: 0 0, 32px 32px;
+  }
+  to {
+    background-position: 0 64px, 32px 96px;
+  }
+}
+.garland {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.garland__bulb {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #f8f9fa;
+  animation: twinkle 1.2s steps(1) infinite;
+}
+.garland__bulb--red {
+  background-color: #e71d36;
+  box-shadow: 0 0 8px #e71d36;
+}
+.garland__bulb--gold {
+  background-color: #ffbe0b;
+  box-shadow: 0 0 8px #ffbe0b;
+  animation-delay: 0.3s;
+}
+.garland__bulb--green {
+  background-color: #2ec4b6;
+  box-shadow: 0 0 8px #2ec4b6;
+  animation-delay: 0.6s;
+}
+.garland__bulb--cyan {
+  background-color: #3a86ff;
+  box-shadow: 0 0 8px #3a86ff;
+  animation-delay: 0.9s;
+}
+
+.postcard {
+  background-color: #1c2541;
+  border: 4px solid #f8f9fa;
+  box-shadow: 6px 6px 0px #ffbe0b;
+  padding: 36px 24px;
+}
+.postcard__header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+.postcard__badge {
+  display: inline-block;
+  background-color: #e71d36;
+  color: #f8f9fa;
+  font-size: 10px;
+  padding: 6px 16px;
+  margin-bottom: 16px;
+  border: 2px solid #f8f9fa;
+}
+.postcard__title {
+  font-size: 22px;
+  color: #ffbe0b;
+  text-shadow: 3px 3px 0px #e71d36;
+  line-height: 1.4;
+}
+.postcard__scene {
+  margin-bottom: 36px;
+}
+.postcard__wishes {
+  margin-bottom: 36px;
+}
+.postcard__footer {
+  text-align: center;
+  border-top: 4px dashed #8d99ae;
+  padding-top: 24px;
+}
+.postcard__sign {
+  font-size: 10px;
+  color: #8d99ae;
+}
+
+.scene {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 24px;
+  align-items: center;
+  background-color: #131b33;
+  border: 4px solid #1b7a71;
+  padding: 24px;
+}
+@media (max-width: 680px) {
+  .scene {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+.pixel-tree {
+  font-family: "Press Start 2P", monospace;
+  font-size: 10px;
+  line-height: 1.35;
+  color: #2ec4b6;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+.pixel-tree__star {
+  color: #ffbe0b;
+  animation: twinkle 0.8s steps(1) infinite;
+}
+
+.greeting__text {
+  color: #f8f9fa;
+}
+
+.wishes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.wish-card {
+  background-color: #131b33;
+  border: 4px solid #f8f9fa;
+  box-shadow: 6px 6px 0px #050814;
+  padding: 16px;
+}
+.wish-card__icon {
+  display: inline-block;
+  font-size: 15px;
+  color: #ffbe0b;
+  margin-bottom: 8px;
+}
+.wish-card__title {
+  font-size: 12px;
+  color: #2ec4b6;
+  margin-bottom: 8px;
+}
+.wish-card__desc {
+  font-size: 10px;
+  color: #8d99ae;
+}
+
+@keyframes twinkle {
+  50% {
+    opacity: 0.35;
+  }
+}/*# sourceMappingURL=main.css.map */

@@ -1,0 +1,47 @@
+@use 'variables' as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.page {
+  min-height: 100vh;
+  background-color: $color-bg-night;
+  color: $color-snow;
+  font-family: $font-pixel;
+  font-size: $font-size-sm;
+  line-height: $line-height-base;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-md $spacing-sm;
+  background-image:
+    radial-gradient($color-snow 2px, transparent 2px),
+    radial-gradient(rgba($color-snow, 0.5) 2px, transparent 2px);
+  background-size: 64px 64px;
+  background-position: 0 0, 32px 32px;
+  animation: snowfall 6s linear infinite;
+
+  &__garland {
+    margin-bottom: $spacing-md;
+  }
+
+  &__postcard {
+    width: 100%;
+    max-width: $card-max-width;
+  }
+}
+
+@keyframes snowfall {
+  from {
+    background-position: 0 0, 32px 32px;
+  }
+  to {
+    background-position: 0 64px, 32px 96px;
+  }
+}
