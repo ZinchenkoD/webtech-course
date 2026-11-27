@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Двіжуха</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+
+    .scene {
+      position: relative;
+      width: 100vw;
+      max-width: 1280px;
+      aspect-ratio: 16 / 9;
+      background: url('bg-kerch.jpg') no-repeat center / cover;
+      overflow: hidden;
+      image-rendering: pixelated;
+      animation: camera-shake 8s linear infinite;
+    }
+
+    /* 1. ХМАРИ */
+    .cloud {
+      position: absolute;
+      background: url('cloud.png') no-repeat center / contain;
+      pointer-events: none;
+    }
+
+    .cloud-1 {
+      top: 10%;
+      width: 18%;
+      aspect-ratio: 4 / 3;
+      animation: float-cloud 45s linear infinite;
+    }
+
+    .cloud-2 {
+      top: 22%;
+      width: 12%;
+      aspect-ratio: 4 / 3;
+      opacity: 0.85;
+      animation: float-cloud 65s linear infinite reverse;
+    }
+
+    .bridge {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -12%;
+      width: 100%;
+      height: 100%;
+      background-repeat: no-repeat;
+      background-position: center bottom;
+      background-size: 100% auto;
+    }
+
+    .bridge-intact {
+      background-image: url('bridge.png');
+      animation: toggle-intact 8s steps(1) infinite;
+    }
+
+    .bridge-broken {
+      background-image: url('bridge-broken.png');
+      opacity: 0;
+      animation: toggle-broken 8s steps(1) infinite;
+    }
+
+    .flamingo {
+      position: absolute;
+      top: 48%;
+      left: -20%;
+      width: 14%;
+      aspect-ratio: 3.2 / 1;
+      background-image: url('flamingo.png');
+      background-repeat: no-repeat;
+      background-size: 800% 100%;
+      animation: 
+        flamingo-frames 0.4s steps(7) infinite,
+        flamingo-flight 8s linear infinite;
+    }
+
+    .explosion {
+      position: absolute;
+      top: 48%;
+      left: 42%;
+      width: 16%;
+      aspect-ratio: 1 / 1;
+      background-image: url('explosion.png');
+      background-repeat: no-repeat;
+      background-size: 800% 100%;
+      opacity: 0;
+      animation: 
+        explosion-frames 0.7s steps(7) infinite,
+        explosion-trigger 8s steps(1) infinite;
+    }
+
+
+    @keyframes float-cloud {
+      from { transform: translateX(-150%); }
+      to   { transform: translateX(650%); }
+    }
+
+    @keyframes flamingo-frames {
+      from { background-position: 0% 0%; }
+      to   { background-position: 100% 0%; }
+    }
+
+    @keyframes flamingo-flight {
+      0% {
+        transform: translate(0, -40px) rotate(8deg);
+        opacity: 1;
+      }
+      34% {
+        transform: translate(430%, 65px) rotate(12deg);
+        opacity: 1;
+      }
+      35%, 100% {
+        transform: translate(440%, 70px) rotate(12deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes explosion-frames {
+      0%   { background-position: 0% 0%; }
+      100% { background-position: 100% 0%; }
+    }
+
+    @keyframes explosion-trigger {
+      0%, 34.9% { opacity: 0; }
+      35%       { opacity: 1; }
+      44%, 100% { opacity: 0; }
+    }
+
+    @keyframes toggle-intact {
+      0%, 35.9% { opacity: 1; }
+      36%, 100% { opacity: 0; }
+    }
+
+    @keyframes toggle-broken {
+      0%, 35.9% { opacity: 0; }
+      36%, 100% { opacity: 1; }
+    }
+
+    @keyframes camera-shake {
+      0%, 34.5%, 42%, 100% { transform: translate(0, 0); }
+      35%   { transform: translate(-8px, 6px); }
+      36%   { transform: translate(8px, -6px); }
+      37%   { transform: translate(-6px, -4px); }
+      38%   { transform: translate(6px, 5px); }
+      39%   { transform: translate(-4px, 3px); }
+      40%   { transform: translate(3px, -2px); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="scene">
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+
+    <div class="bridge bridge-intact"></div>
+    <div class="bridge bridge-broken"></div>
+
+    <div class="flamingo"></div>
+    <div class="explosion"></div>
+  </div>
+
+</body>
+</html>
