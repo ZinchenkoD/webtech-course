@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Plan — Планер на тиждень</title>
+  <!-- Підключення кастомних шрифтів Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee+Shade&family=Montserrat:wght@600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="planner">
+    <!-- Верхня панель планера -->
+    <header class="planner-header">
+      <h1 class="planner-title">WEEKLY PLAN</h1>
+
+      <label class="header-field">
+        <span>WEEK OF</span>
+        <input type="text" aria-label="Week of">
+      </label>
+
+      <label class="header-field">
+        <span>HEALTHY HABIT</span>
+        <input type="text" aria-label="Healthy habit">
+      </label>
+
+      <div class="header-status">
+        <label class="status-item">
+          <span>ROCKED IT</span>
+          <input type="checkbox" class="custom-checkbox">
+        </label>
+        <label class="status-item">
+          <span>ROOM FOR IMPROVEMENT</span>
+          <input type="checkbox" class="custom-checkbox">
+        </label>
+      </div>
+    </header>
+
+    <!-- Основна сітка: ліва колонка завдань + сітка днів тижня -->
+    <div class="planner-body">
+      <!-- Ліва колонка: TO DO -->
+      <aside class="todo-column">
+        <div class="todo-badge">TO DO</div>
+
+        <section class="todo-section">
+          <h2>TOP 3 GOALS</h2>
+          <div class="task-list">
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Goal 1"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Goal 2"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Goal 3"></div>
+          </div>
+        </section>
+
+        <section class="todo-section">
+          <h2>EVERYTHING ELSE</h2>
+          <div class="task-list">
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Task 1"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Task 2"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Task 3"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Task 4"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Task 5"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Task 6"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Task 7"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Task 8"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Task 9"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Task 10"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Task 11"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Task 12"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Task 13"></div>
+          </div>
+        </section>
+
+        <section class="todo-section">
+          <h2>NEXT WEEK</h2>
+          <div class="task-list">
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Next week 1"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Next week 2"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Next week 3"></div>
+            <div class="task-row"><input type="checkbox" class="custom-checkbox"><input type="text" aria-label="Next week 4"></div>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Права частина: Дні тижня на CSS Grid -->
+      <section class="days-grid" aria-label="Дні тижня">
+        <article class="day-card monday">
+          <div class="day-header">
+            <span class="spacer"></span>
+            <h3>MONDAY</h3>
+            <input type="checkbox" class="custom-checkbox" aria-label="Monday completed">
+          </div>
+          <textarea aria-label="Нотатки на понеділок"></textarea>
+        </article>
+
+        <article class="day-card tuesday">
+          <div class="day-header">
+            <span class="spacer"></span>
+            <h3>TUESDAY</h3>
+            <input type="checkbox" class="custom-checkbox" aria-label="Tuesday completed">
+          </div>
+          <textarea aria-label="Нотатки на вівторок"></textarea>
+        </article>
+
+        <article class="day-card wednesday">
+          <div class="day-header">
+            <span class="spacer"></span>
+            <h3>WEDNESDAY</h3>
+            <input type="checkbox" class="custom-checkbox" aria-label="Wednesday completed">
+          </div>
+          <textarea aria-label="Нотатки на середу"></textarea>
+        </article>
+
+        <article class="day-card thursday has-corner">
+          <div class="day-header">
+            <span class="spacer"></span>
+            <h3>THURSDAY</h3>
+            <input type="checkbox" class="custom-checkbox" aria-label="Thursday completed">
+          </div>
+          <textarea aria-label="Нотатки на четвер"></textarea>
+        </article>
+
+        <article class="day-card friday has-corner">
+          <div class="day-header">
+            <span class="spacer"></span>
+            <h3>FRIDAY</h3>
+            <input type="checkbox" class="custom-checkbox" aria-label="Friday completed">
+          </div>
+          <textarea aria-label="Нотатки на п'ятницю"></textarea>
+        </article>
+
+        <article class="day-card saturday has-corner">
+          <div class="day-header">
+            <span class="spacer"></span>
+            <h3>SATURDAY</h3>
+            <input type="checkbox" class="custom-checkbox" aria-label="Saturday completed">
+          </div>
+          <textarea aria-label="Нотатки на суботу"></textarea>
+        </article>
+
+        <article class="day-card sunday">
+          <div class="day-header">
+            <span class="spacer"></span>
+            <h3>SUNDAY</h3>
+            <input type="checkbox" class="custom-checkbox" aria-label="Sunday completed">
+          </div>
+          <textarea aria-label="Нотатки на неділю"></textarea>
+        </article>
+      </section>
+    </div>
+
+    <footer class="planner-footer"></footer>
+  </main>
+</body>
+</html>

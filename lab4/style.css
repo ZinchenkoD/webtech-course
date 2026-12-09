@@ -1,0 +1,276 @@
+:root {
+  --border-dark: #7a7a7a;
+  --border-light: #b8b8b8;
+  --text-main: #2b2b2b;
+  --bg-page: #eaeaea;
+  --bg-sheet: #ffffff;
+  --font-display: 'Bungee Shade', cursive;
+  --font-ui: 'Montserrat', sans-serif;
+  --font-hand: 'Patrick Hand', cursive;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: var(--font-ui);
+  padding: clamp(10px, 2vw, 24px);
+  min-height: 100vh;
+  display: grid;
+  place-items: start center;
+}
+
+/* Головний контейнер планера (гумова ширина без перебудови в мобільну верстку) */
+.planner {
+  width: min(96vw, 1380px);
+  min-width: 780px;
+  background-color: var(--bg-sheet);
+  border: 2px solid var(--border-dark);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  display: grid;
+  grid-template-rows: auto 1fr 12px;
+}
+
+/* 1. Шапка планера на CSS Grid */
+.planner-header {
+  display: grid;
+  grid-template-columns: auto minmax(160px, 1fr) minmax(180px, 1.15fr) auto;
+  align-items: end;
+  gap: clamp(12px, 2vw, 26px);
+  padding: 12px 18px 10px;
+  border-bottom: 6px solid var(--border-dark);
+}
+
+.planner-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.6vw, 2.35rem);
+  line-height: 1;
+  letter-spacing: 1px;
+  color: #222;
+  white-space: nowrap;
+}
+
+.header-field {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: end;
+  gap: 8px;
+  font-size: clamp(0.68rem, 0.95vw, 0.85rem);
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  white-space: nowrap;
+}
+
+.header-field input {
+  width: 100%;
+  min-width: 60px;
+  border: none;
+  border-bottom: 1.5px solid var(--border-dark);
+  font-family: var(--font-hand);
+  font-size: clamp(0.95rem, 1.2vw, 1.15rem);
+  color: var(--text-main);
+  padding: 0 4px 1px;
+  background: transparent;
+  outline: none;
+}
+
+.header-field input:focus {
+  border-bottom-color: #111;
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.header-status {
+  display: grid;
+  gap: 5px;
+  justify-items: end;
+}
+
+.status-item {
+  display: grid;
+  grid-template-columns: auto 16px;
+  align-items: center;
+  gap: 8px;
+  font-size: clamp(0.62rem, 0.85vw, 0.78rem);
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Кастомні клікабельні чекбокси */
+.custom-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 15px;
+  height: 15px;
+  border: 1.5px solid var(--border-light);
+  background-color: #fff;
+  cursor: pointer;
+  display: grid;
+  place-content: center;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.custom-checkbox:hover {
+  border-color: var(--border-dark);
+}
+
+.custom-checkbox::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  transform: scale(0);
+  transition: transform 0.12s ease-in-out;
+  background-color: #2b2b2b;
+  clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+}
+
+.custom-checkbox:checked {
+  border-color: var(--border-dark);
+}
+
+.custom-checkbox:checked::before {
+  transform: scale(1);
+}
+
+/* 2. Основна двоколонкова сітка */
+.planner-body {
+  display: grid;
+  grid-template-columns: minmax(220px, 26.5%) 1fr;
+}
+
+/* Ліва колонка TO DO */
+.todo-column {
+  border-right: 4px solid var(--border-dark);
+  padding: 6px 14px 16px;
+  display: grid;
+  align-content: start;
+  gap: 14px;
+}
+
+.todo-badge {
+  justify-self: end;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin-bottom: -8px;
+}
+
+.todo-section h2 {
+  font-size: clamp(0.75rem, 1vw, 0.9rem);
+  font-weight: 800;
+  margin-bottom: 6px;
+  letter-spacing: 0.3px;
+}
+
+.task-list {
+  display: grid;
+  gap: 6px;
+}
+
+.task-row {
+  display: grid;
+  grid-template-columns: 16px 1fr;
+  align-items: center;
+  gap: 8px;
+}
+
+.task-row input[type="text"] {
+  width: 100%;
+  border: none;
+  border-bottom: 1.5px solid var(--border-light);
+  font-family: var(--font-hand);
+  font-size: clamp(0.95rem, 1.15vw, 1.1rem);
+  color: var(--text-main);
+  padding: 1px 4px;
+  background: transparent;
+  outline: none;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.task-row input[type="text"]:focus {
+  border-bottom-color: var(--border-dark);
+}
+
+/* Закреслення тексту завдання при відмітці чекбокса */
+.task-row .custom-checkbox:checked + input[type="text"] {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* 3. Сітка днів тижня (3 колонки х 4 рядки: Пн-Пт по 2 рядки, Сб і Нд по 1 рядку) */
+.days-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(4, minmax(150px, 1fr));
+}
+
+.day-card {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  padding: 10px 12px;
+  border-right: 1.5px solid var(--border-dark);
+  border-bottom: 1.5px solid var(--border-dark);
+}
+
+.monday    { grid-column: 1; grid-row: 1 / 3; }
+.tuesday   { grid-column: 2; grid-row: 1 / 3; }
+.wednesday { grid-column: 3; grid-row: 1 / 3; border-right: none; }
+.thursday  { grid-column: 1; grid-row: 3 / 5; border-bottom: none; }
+.friday    { grid-column: 2; grid-row: 3 / 5; border-bottom: none; }
+.saturday  { grid-column: 3; grid-row: 3 / 4; border-right: none; }
+.sunday    { grid-column: 3; grid-row: 4 / 5; border-right: none; border-bottom: none; }
+
+/* Декоративні сірі кутики з шаблону (Thursday, Friday, Saturday) */
+.has-corner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 12px 12px 0 0;
+  border-color: var(--border-dark) transparent transparent transparent;
+}
+
+.day-header {
+  display: grid;
+  grid-template-columns: 16px 1fr 16px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.day-header h3 {
+  text-align: center;
+  font-size: clamp(0.78rem, 1.05vw, 0.95rem);
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.day-card textarea {
+  width: 100%;
+  height: 100%;
+  border: none;
+  resize: none;
+  outline: none;
+  background: transparent;
+  font-family: var(--font-hand);
+  font-size: clamp(1rem, 1.25vw, 1.2rem);
+  line-height: 1.45;
+  color: var(--text-main);
+}
+
+.day-card textarea:focus {
+  background-color: rgba(0, 0, 0, 0.015);
+}
+
+/* Нижня декоративна смуга */
+.planner-footer {
+  background-color: var(--border-dark);
+}

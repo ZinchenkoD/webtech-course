@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fullsize Клавіатура — Практична робота №4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <div class="cable"></div>
+    <div class="keyboard">
+      <div class="top-strip">
+        <div class="well esc-well">
+          <button class="key left">Esc</button>
+        </div>
+
+        <div class="well f-well">
+          <button class="key">F1</button>
+          <button class="key">F2</button>
+          <button class="key">F3</button>
+          <button class="key">F4</button>
+        </div>
+
+        <div class="well f-well">
+          <button class="key">F5</button>
+          <button class="key">F6</button>
+          <button class="key">F7</button>
+          <button class="key">F8</button>
+        </div>
+
+        <div class="well f-well">
+          <button class="key">F9</button>
+          <button class="key">F10</button>
+          <button class="key">F11</button>
+          <button class="key">F12</button>
+        </div>
+
+        <div class="well sys-well">
+          <button class="key split-key">
+            <span>PrtSc</span>
+            <span class="divider"></span>
+            <span>SysRq</span>
+          </button>
+          <button class="key stack-key">
+            <span>Scroll</span>
+            <span>Lock</span>
+          </button>
+          <button class="key split-key">
+            <span>Pause</span>
+            <span class="divider"></span>
+            <span>Break</span>
+          </button>
+        </div>
+
+        <div class="leds">
+          <div class="led-item">
+            <span>1</span>
+            <span class="led-dot on"></span>
+          </div>
+          <div class="led-item">
+            <span>A</span>
+            <span class="led-dot"></span>
+          </div>
+          <div class="led-item">
+            <span>↓</span>
+            <span class="led-dot"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lower-area">
+        <div class="well main-well">
+          <button class="key dual u1"><span>~</span><span>`</span></button>
+          <button class="key dual u1"><span>!</span><span>1</span></button>
+          <button class="key legend u1"><span class="tl">@</span><span class="bl">2</span><span class="br">"</span></button>
+          <button class="key legend u1"><span class="tl">#</span><span class="bl">3</span><span class="br">№</span></button>
+          <button class="key legend u1"><span class="tl">$</span><span class="bl">4</span><span class="br">;</span></button>
+          <button class="key dual u1"><span>%</span><span>5</span></button>
+          <button class="key legend u1"><span class="tl">^</span><span class="bl">6</span><span class="br">:</span></button>
+          <button class="key legend u1"><span class="tl">&amp;</span><span class="bl">7</span><span class="br">?</span></button>
+          <button class="key dual u1"><span>*</span><span>8</span></button>
+          <button class="key dual u1"><span>(</span><span>9</span></button>
+          <button class="key dual u1"><span>)</span><span>0</span></button>
+          <button class="key dual u1"><span>_</span><span>-</span></button>
+          <button class="key dual u1"><span>+</span><span>=</span></button>
+          <button class="key left small-label u2">← Backspace</button>
+
+          <button class="key left small-label u15">Tab ⇥</button>
+          <button class="key legend u1"><span class="tl">Q</span><span class="br">Й</span></button>
+          <button class="key legend u1"><span class="tl">W</span><span class="br">Ц</span></button>
+          <button class="key legend u1"><span class="tl">E</span><span class="br">У</span></button>
+          <button class="key legend u1"><span class="tl">R</span><span class="br">К</span></button>
+          <button class="key legend u1"><span class="tl">T</span><span class="br">Е</span></button>
+          <button class="key legend u1"><span class="tl">Y</span><span class="br">Н</span></button>
+          <button class="key legend u1"><span class="tl">U</span><span class="br">Г</span></button>
+          <button class="key legend u1"><span class="tl">I</span><span class="br">Ш</span></button>
+          <button class="key legend u1"><span class="tl">O</span><span class="br">Щ</span></button>
+          <button class="key legend u1"><span class="tl">P</span><span class="br">З</span></button>
+          <button class="key legend u1"><span class="tl">{</span><span class="bl">[</span><span class="br">Х</span></button>
+          <button class="key legend u1"><span class="tl">}</span><span class="bl">]</span><span class="br">Ї</span></button>
+          <button class="key legend u15"><span class="tl">|</span><span class="bl">\</span><span class="br">Ґ</span></button>
+
+          <button class="key caps-key u175"><span>Caps</span><span>Lock</span></button>
+          <button class="key legend u1"><span class="tl">A</span><span class="br">Ф</span></button>
+          <button class="key legend u1"><span class="tl">S</span><span class="br">І</span></button>
+          <button class="key legend u1"><span class="tl">D</span><span class="br">В</span></button>
+          <button class="key legend u1"><span class="tl">F</span><span class="br">А</span></button>
+          <button class="key legend u1"><span class="tl">G</span><span class="br">П</span></button>
+          <button class="key legend u1"><span class="tl">H</span><span class="br">Р</span></button>
+          <button class="key legend u1"><span class="tl">J</span><span class="br">О</span></button>
+          <button class="key legend u1"><span class="tl">K</span><span class="br">Л</span></button>
+          <button class="key legend u1"><span class="tl">L</span><span class="br">Д</span></button>
+          <button class="key legend u1"><span class="tl">:</span><span class="bl">;</span><span class="br">Ж</span></button>
+          <button class="key legend u1"><span class="tl">"</span><span class="bl">'</span><span class="br">Є</span></button>
+          <button class="key left small-label u225">↵ Enter</button>
+
+          <button class="key left small-label u225">⇧ Shift</button>
+          <button class="key legend u1"><span class="tl">Z</span><span class="br">Я</span></button>
+          <button class="key legend u1"><span class="tl">X</span><span class="br">Ч</span></button>
+          <button class="key legend u1"><span class="tl">C</span><span class="br">С</span></button>
+          <button class="key legend u1"><span class="tl">V</span><span class="br">М</span></button>
+          <button class="key legend u1"><span class="tl">B</span><span class="br">И</span></button>
+          <button class="key legend u1"><span class="tl">N</span><span class="br">Т</span></button>
+          <button class="key legend u1"><span class="tl">M</span><span class="br">Ь</span></button>
+          <button class="key legend u1"><span class="tl">&lt;</span><span class="bl">,</span><span class="br">Б</span></button>
+          <button class="key legend u1"><span class="tl">&gt;</span><span class="bl">.</span><span class="br">Ю</span></button>
+          <button class="key legend u1"><span class="tl">?</span><span class="bl">/</span><span class="br">.</span></button>
+          <button class="key left small-label u275">⇧ Shift</button>
+
+          <button class="key left small-label u125">Ctrl</button>
+          <button class="key left small-label u125">Win</button>
+          <button class="key left small-label u125">Alt</button>
+          <button class="key u625"></button>
+          <button class="key left small-label u125">Alt</button>
+          <button class="key left small-label u125">Fn</button>
+          <button class="key left menu-icon u125">▤</button>
+          <button class="key left small-label u125">Ctrl</button>
+        </div>
+
+        <div class="nav-column">
+          <div class="well nav-top-well">
+            <button class="key small-label">Ins</button>
+            <button class="key small-label">Home</button>
+            <button class="key small-label">PgUp</button>
+            <button class="key small-label">Del</button>
+            <button class="key small-label">End</button>
+            <button class="key small-label">PgDn</button>
+          </div>
+
+          <div class="arrows-grid">
+            <div class="arrow-cell top-arrow">
+              <button class="key">↑</button>
+            </div>
+            <div class="arrow-cell bottom-left-arrow">
+              <button class="key">←</button>
+            </div>
+            <div class="arrow-cell bottom-mid-arrow">
+              <button class="key">↓</button>
+            </div>
+            <div class="arrow-cell bottom-right-arrow">
+              <button class="key">→</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="well num-well">
+          <button class="key stack-key"><span>Num</span><span>Lock</span></button>
+          <button class="key">/</button>
+          <button class="key">*</button>
+          <button class="key">-</button>
+
+          <button class="key dual"><span>7</span><span class="sub-nav">Home</span></button>
+          <button class="key dual"><span>8</span><span>↑</span></button>
+          <button class="key dual"><span>9</span><span class="sub-nav">PgUp</span></button>
+          <button class="key tall-key">+</button>
+
+          <button class="key dual"><span>4</span><span>←</span></button>
+          <button class="key single">5</button>
+          <button class="key dual"><span>6</span><span>→</span></button>
+
+          <button class="key dual"><span>1</span><span class="sub-nav">End</span></button>
+          <button class="key dual"><span>2</span><span>↓</span></button>
+          <button class="key dual"><span>3</span><span class="sub-nav">PgDn</span></button>
+          <button class="key tall-key small-label">Enter</button>
+
+          <button class="key dual zero-key"><span>0</span><span class="sub-nav">Ins</span></button>
+          <button class="key dual"><span>.</span><span class="sub-nav">Del</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
